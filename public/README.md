@@ -1,0 +1,1 @@
+Place static assets here (e.g., favicon.ico, images)

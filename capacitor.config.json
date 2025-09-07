@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.financialdashboard",
+  "appName": "Financial Dashboard",
+  "webDir": ".next",
+  "bundledWebRuntime": false
+}
